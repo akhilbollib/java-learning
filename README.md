@@ -1,22 +1,23 @@
-☕ Java Learning Journey
+# ☕ Java Learning Journey
 
 Welcome to my Java Learning Repository!
 
-This repository documents my journey towards becoming a Java Backend Developer. I am learning Java step by step through daily practice, coding exercises, and hands-on projects.
+This repository documents my journey towards becoming a **Java Backend Developer**. I am learning Java step by step through daily practice, coding exercises, and hands-on projects.
 
-🎯 Goal
+## 🎯 Goal
 
 To become a skilled Java Developer by building strong programming fundamentals and developing real-world applications.
 
-📚 Topics Covered
+## 📚 Topics Covered
 
-Day| Topics
-Day 1| Introduction to Java and Basics
-Day 2| Variables and Data Types
-Day 3| Operators and Type Casting
-Day 4| Decision-Making Statements
+| Day | Topics |
+|---|---|
+| Day 1 | Introduction to Java and Basics |
+| Day 2 | Variables and Data Types |
+| Day 3 | Operators and Type Casting |
+| Day 4 | Decision-Making Statements |
 
-💻 Programs
+## 💻 Programs
 
 This repository contains Java programs based on the concepts I learn every day, including:
 
@@ -30,7 +31,7 @@ This repository contains Java programs based on the concepts I learn every day, 
 - Grade calculation
 - ATM menu program
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Java
 - JDK
@@ -38,8 +39,9 @@ This repository contains Java programs based on the concepts I learn every day, 
 - Git
 - GitHub
 
-📂 Repository Structure
+## 📂 Repository Structure
 
+```text
 java-learning/
 │
 ├── Day-1/
@@ -48,12 +50,13 @@ java-learning/
 ├── Day 4 - Decision-Making Statements/
 │
 └── README.md
+```
 
-📈 My Learning Progress
+## 📈 My Learning Progress
 
 I regularly update this repository with new Java programs, exercises, and concepts as I progress through my learning journey.
 
-🚀 Future Learning Goals
+## 🚀 Future Learning Goals
 
 - Loops and Arrays
 - Object-Oriented Programming (OOP)
@@ -65,10 +68,10 @@ I regularly update this repository with new Java programs, exercises, and concep
 - REST APIs
 - Backend Development Projects
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 I am a student passionate about programming and software development. I am currently focusing on Java and backend development, improving my problem-solving and coding skills through consistent practice.
 
-One day, one concept, one program at a time!
+**One day, one concept, one program at a time!**
 
 ⭐ Thank you for visiting my repository!
