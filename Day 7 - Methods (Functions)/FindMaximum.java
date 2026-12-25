@@ -1,5 +1,5 @@
 import java .util.*;
-public class Maximum{
+public class FindMaximum{
     static void findMax(int a, int b, int c){
         int max = a;
         if (b > max){

@@ -1,5 +1,5 @@
 import java.util.*;
-public class Even{
+public class EvenOdd{
     static void isEven(int number) {
        String message = (number % 2 == 0) ? "It is an even number" : "It is an odd number";
        System.out.println(message);
